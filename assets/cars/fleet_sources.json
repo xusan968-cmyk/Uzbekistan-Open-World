@@ -1,0 +1,41 @@
+{
+  "sources": [
+    {
+      "author": "Emmanual Robinson, Jr. (https://sketchfab.com/3001105)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/2015-tahoe-police-package-6a54c2ad942a4418947d8ce03f872ea6",
+      "title": "2015 Tahoe Police Package"
+    },
+    {
+      "author": "coderslava402 (https://sketchfab.com/coderslava402)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/abrams-m1a2-0e98541f6f684311ac7a8abe08c9449e",
+      "title": "abrams m1a2"
+    },
+    {
+      "author": "Mr_Chiko (https://sketchfab.com/Mr_Chiko)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/t-90m-russia-546815d36d7a4ed1ba506e39329489dd",
+      "title": "T-90M - Russia"
+    },
+    {
+      "author": "Jamie Hamel-Smith (https://sketchfab.com/jamie3d)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/three-cylinder-naked-street-bike-0897a975845647919728095d117a6255",
+      "title": "Three Cylinder Naked Street Bike"
+    },
+    {
+      "author": "KojfDiscord (https://sketchfab.com/KojfDiscord)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/ztq-15-armored-warfare-9c4cbc8f3c624625a1621032d7f58dc1",
+      "title": "ZTQ-15 (Armored Warfare)"
+    },
+    {
+      "author": "buh (https://sketchfab.com/buh-late)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/leopard-2-a6-7cb23d5322df4b409a880de635826067",
+      "title": "Leopard 2 A6"
+    }
+  ],
+  "changes": "FFC: game scale, mesh simplification, articulation, materials and texture resizing."
+}

@@ -1,0 +1,27 @@
+config_version=5
+[application]
+config/name="FFC: Fergana Free City"
+config/version="1.54.0"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Godot/app_userdata/Palmshore Bay"
+config/icon="res://assets/ffc_icon.png"
+config/windows_native_icon="res://assets/ffc_icon.ico"
+run/main_scene="res://game_boot.tscn"
+[autoload]
+FfcLocale="*res://game_locale.gd"
+FfcLoading="*res://game_loading.gd"
+FfcLan="*res://game_lan.gd"
+FfcAwards="*res://game_achievements.gd"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=800
+window/size/window_width_override=1280
+window/size/window_height_override=800
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.52,0.73,0.83,1)
+lights_and_shadows/directional_shadow/size=2048
+

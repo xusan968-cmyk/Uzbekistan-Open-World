@@ -1,0 +1,138 @@
+{
+  "provided_by_user": true,
+  "author_credit": "Quaternius",
+  "models": [
+    {
+      "id": "punk_jacket",
+      "source": "Punk by Quaternius - BTALZymknF.glb",
+      "source_sha256": "94afa8718093cc7f9e51cdc0b35f4432c1c2f1901177f98fbbbcb4c6fd79b163",
+      "bytes": 1359964,
+      "removed_props": [
+        "Icosphere"
+      ],
+      "bones": 62,
+      "clips": 13,
+      "materials": 1
+    },
+    {
+      "id": "woman_casual",
+      "source": "Animated Woman by Quaternius - qJ2gsTUBHL.glb",
+      "source_sha256": "a2212729826b718e59e698211ed3951c22459b48733b1ee6a24fac0abf74dca8",
+      "bytes": 1473036,
+      "removed_props": [
+        "Icosphere"
+      ],
+      "bones": 62,
+      "clips": 13,
+      "materials": 1
+    },
+    {
+      "id": "woman_dress",
+      "source": "Animated Woman by Quaternius - nIItLV9nxS.glb",
+      "source_sha256": "a6522fe53d15de21130a957d1bf2b8a9a58d4e4e9a12af646645b667a9bb2d17",
+      "bytes": 1432480,
+      "removed_props": [
+        "Icosphere"
+      ],
+      "bones": 62,
+      "clips": 13,
+      "materials": 1
+    },
+    {
+      "id": "casual",
+      "source": "Casual Character by Quaternius - kZ3DmIoGip.glb",
+      "source_sha256": "fea7e71271203e7073f1a073fa1208de7402df276f87f80e149bf7589b5d46b4",
+      "bytes": 1394904,
+      "removed_props": [
+        "Icosphere"
+      ],
+      "bones": 62,
+      "clips": 13,
+      "materials": 1
+    },
+    {
+      "id": "hoodie",
+      "source": "Hoodie Character by Quaternius - gKLBoRsyKe.glb",
+      "source_sha256": "0de1bcd789d409214cf82f66f61daeb53d2f7de6d914b23e7b3660bfb3dee61e",
+      "bytes": 1458632,
+      "removed_props": [
+        "Icosphere"
+      ],
+      "bones": 62,
+      "clips": 13,
+      "materials": 1
+    },
+    {
+      "id": "swat",
+      "source": "SWAT by Quaternius - Btfn3G5Xv4.glb",
+      "source_sha256": "a835107bac833eb916c494e10997ae1709e85957ea6f6c59ace3c9a66f6d1fec",
+      "bytes": 1582036,
+      "removed_props": [
+        "Icosphere"
+      ],
+      "bones": 62,
+      "clips": 13,
+      "materials": 1
+    },
+    {
+      "id": "business",
+      "source": "Business Man by Quaternius - JFrLIKqvCH.glb",
+      "source_sha256": "82b81257c1e94cd9ee48cb1dcbe5ff506e81c9ce67cd0c5af542d8712dca546e",
+      "bytes": 1520964,
+      "removed_props": [
+        "Icosphere"
+      ],
+      "bones": 62,
+      "clips": 13,
+      "materials": 1
+    },
+    {
+      "id": "punk",
+      "source": "Punk.glb",
+      "source_sha256": "77cbb6838bf207fc948848ddb389ea43d4bb30c52ec62c5a2fc84bbf35c88c52",
+      "bytes": 1416912,
+      "removed_props": [
+        "Icosphere"
+      ],
+      "bones": 62,
+      "clips": 13,
+      "materials": 1
+    },
+    {
+      "id": "soldier",
+      "source": "Soldier.glb",
+      "source_sha256": "8df8a98f513dd2236789992f575dbab9552a724e6dd9ce9d2e061690eccfa439",
+      "bytes": 1678960,
+      "removed_props": [
+        "Icosphere"
+      ],
+      "bones": 62,
+      "clips": 13,
+      "materials": 1
+    },
+    {
+      "id": "suit",
+      "source": "Suit.glb",
+      "source_sha256": "12aece21fecd08fb079d2fa390faa40c705e26ea8f779b5005b8bf6cbe501837",
+      "bytes": 1482984,
+      "removed_props": [
+        "Icosphere"
+      ],
+      "bones": 62,
+      "clips": 13,
+      "materials": 1
+    },
+    {
+      "id": "worker",
+      "source": "Worker.glb",
+      "source_sha256": "078e459440ae30ce6aa186f5fc1a5db075f308387c34eec4ada8c8f538ae2646",
+      "bytes": 1433080,
+      "removed_props": [
+        "Icosphere"
+      ],
+      "bones": 62,
+      "clips": 13,
+      "materials": 1
+    }
+  ]
+}

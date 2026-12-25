@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://destinations/shanghai.gd" id="1_city"]
+[ext_resource type="Script" path="res://destinations/shanghai_layout.gd" id="2_layout"]
+
+[node name="Shanghai" type="Node3D"]
+script = ExtResource("1_city")
+
+[node name="CityLayout" type="Node3D" parent="."]
+script = ExtResource("2_layout")
