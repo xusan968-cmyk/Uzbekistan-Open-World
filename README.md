@@ -1,3 +1,5 @@
+<img width="2172" height="724" alt="0f2c9319-e5e4-4200-93aa-743f6fa73f04" src="https://github.com/user-attachments/assets/84d3a542-b9b1-46cc-bce0-eb05598e5009" />
+
 # 🇺🇿 Uzbekistan Open World
 
 An ambitious 3D open-world game inspired by Uzbekistan,
